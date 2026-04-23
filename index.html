@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afnan Aziz | Full Stack Developer</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- Floating Particles Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">Afnan<span class="text-gradient">.Dev</span></a>
+            <div class="mobile-toggle" id="mobile-toggle">
+                <i class="ph ph-list"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-bg-glow-2"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text reveal">
+                    <h3>Hello, I am</h3>
+                    <h1>Afnan Aziz</h1>
+                    <p>I am a passionate <span class="text-gradient">Full Stack Developer</span> who transforms complex problems into clean and efficient code.</p>
+                    <div class="cta-buttons">
+                        <a href="#contact" class="btn btn-primary">Hire Me</a>
+                        <a href="#portfolio" class="btn btn-outline">View Work</a>
+                    </div>
+                </div>
+                <div class="hero-img-wrapper reveal">
+                    <div class="profile-ring"></div>
+                    <div class="profile-ring-2"></div>
+                    <div class="hero-blob"></div>
+                    <div class="profile-glow"></div>
+                    <img src="./image/Profile Pic.jpg" alt="Afnan Aziz" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img reveal">
+                    <img src="./image/Gemini_Generated_Image_66acke66acke66ac.png" alt="Workspace" class="about-img">
+                </div>
+                <div class="about-content reveal">
+                    <h4 class="text-gradient">About Me</h4>
+                    <h2>My Journey and Skills</h2>
+                    <p style="margin-top: 20px; color: var(--text-muted);">
+                        I love technology. I have a passion for learning new technologies. I always focus on building user-friendly and scalable applications. I not only make websites look good, but also ensure they are fast and secure.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3>3+</h3>
+                            <p>Years Exp.</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>20+</h3>
+                            <p>Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>My Services</h2>
+                <p>The quality I deliver</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap"><i class="ph ph-code service-icon"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive websites using HTML, CSS, JavaScript, and modern frameworks like React.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap"><i class="ph ph-paint-brush-broad service-icon"></i></div>
+                    <h3>UI/UX Design</h3>
+                    <p>Clean and modern designs that attract users and are easy to use.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap"><i class="ph ph-database service-icon"></i></div>
+                    <h3>Backend System</h3>
+                    <p>Database management and server-side logic to keep your data safe.</p>
+                </div>
+
+
+
+
+                
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap"><i class="ph ph-plug service-icon"></i></div>
+                    <h3>Professional Motion Graphic</h3>
+                    <p>I am a passionate and creative Graphic Designer with a strong eye for visual storytelling. </p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap"><i class="ph ph-device-mobile service-icon"></i></div>
+                    <h3>Responsive Design</h3>
+                    <p>Making websites work perfectly on all devices — mobile, tablet, and desktop.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap"><i class="ph ph-magnifying-glass service-icon"></i></div>
+                    <h3>SEO Optimization</h3>
+                    <p>Improving search engine rankings with clean code, meta tags, and fast loading speed.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon-wrap"><i class="ph ph-wrench service-icon"></i></div>
+                    <h3>Maintenance & Support</h3>
+                    <p>Ongoing website updates, bug fixes, security patches, and performance monitoring.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>My Recent Projects</h2>
+                <p>The work I have done recently</p>
+            </div>
+            <div class="portfolio-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+                <button class="filter-btn" data-filter="ui">UI/UX</button>
+                <button class="filter-btn" data-filter="react">React</button>
+            </div>
+            <div class="portfolio-grid" id="portfolio-grid">
+                <div class="portfolio-card reveal" data-category="web">
+                    <div class="portfolio-img-wrapper">
+                        <img src="./image/Screenshot (37).png" alt="E-Commerce">
+                        <div class="project-number">01</div>
+                    </div>
+                    <div class="portfolio-card-body">
+                        <div class="portfolio-card-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                        <h3>Online Store</h3>
+                        <p>A fully functional e-commerce website with product listing and cart functionality.</p>
+                        <div class="portfolio-card-footer">
+                            <a href="https://afnan-wazir786.github.io/Ecommerce-Website/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            <div class="portfolio-card-links"><a href="https://afnan-wazir786.github.io/Ecommerce-Website/" target="_blank"><i class="ph ph-arrow-square-out"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card reveal" data-category="react">
+                    <div class="portfolio-img-wrapper">
+                        <img src="./image/amazoon.png" alt="Amazoon">
+                        <div class="project-number">02</div>
+                    </div>
+                    <div class="portfolio-card-body">
+                        <div class="portfolio-card-tags"><span>React</span><span>ChartJS</span></div>
+                        <h3>Amazoon Website</h3>
+                        <p>Amazon-style e-commerce website with cart and product features.</p>
+                        <div class="portfolio-card-footer">
+                            <a href="https://afnan-wazir786.github.io/Amazoon-website/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            <div class="portfolio-card-links"><a href="https://afnan-wazir786.github.io/Amazoon-website/" target="_blank"><i class="ph ph-arrow-square-out"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card reveal" data-category="ui">
+                    <div class="portfolio-img-wrapper">
+                        <img src="./image/Facebook.png" alt="Facebook Clone">
+                        <div class="project-number">03</div>
+                    </div>
+                    <div class="portfolio-card-body">
+                        <div class="portfolio-card-tags"><span>Figma</span><span>UI/UX</span></div>
+                        <h3>Facebook Clone</h3>
+                        <p>Facebook-style social media UI design with modern interface.</p>
+                        <div class="portfolio-card-footer">
+                            <a href="https://afnan-wazir786.github.io/Facebook-Clone/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            <div class="portfolio-card-links"><a href="https://afnan-wazir786.github.io/Facebook-Clone/" target="_blank"><i class="ph ph-arrow-square-out"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card reveal" data-category="web">
+                    <div class="portfolio-img-wrapper">
+                        <img src="./image/caculator.png" alt="Todo App">
+                        <div class="project-number">04</div>
+                    </div>
+                    <div class="portfolio-card-body">
+                        <div class="portfolio-card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <h3>Professional Keyboard</h3>
+                        <p>Developed a virtual laptop keyboard using HTML, CSS, and JavaScript that simulates real keyboard input with interactive key press functionality.</p>
+                        <div class="portfolio-card-footer">
+                            <a href="#" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            <div class="portfolio-card-links"><a href="https://afnan-wazir786.github.io/professional_keyboard/" target="_blank"><i class="ph ph-arrow-square-out"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card reveal" data-category="web">
+                    <div class="portfolio-img-wrapper">
+                        <img src="./image/caculator.png" alt="Weather App">
+                        <div class="project-number">05</div>
+                    </div>
+                    <div class="portfolio-card-body">
+                        <div class="portfolio-card-tags"><span>HTML</span><span>CSS</span><span>API</span></div>
+                        <h3>Function Calculator</h3>
+                        <p>A functional calculator built using JavaScript that performs basic arithmetic operations such as addition, subtraction, multiplication, and division with a user-friendly interface. </p>
+                        <div class="portfolio-card-footer">
+                            <a href="https://afnan-wazir786.github.io/calculator-in-function-with-alert/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            <div class="portfolio-card-links"><a href="#" target="_blank"><i class="ph ph-arrow-square-out"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card reveal" data-category="react">
+                    <div class="portfolio-img-wrapper">
+                        <img src="./image/salt in paper.png" alt="Quiz App">
+                        <div class="project-number">06</div>
+                    </div>
+                    <div class="portfolio-card-body">
+                        <div class="portfolio-card-tags"><span>Html</span><span>Css</span><span>Jawa script</span></div>
+                        <h3>Salt in Paper Website</h3>
+                        <p>Developed a restaurant website inspired by Salt’n Pepper, showcasing menu items, services, and a clean user-friendly interface.</p>
+                        <div class="portfolio-card-footer">
+                            <a href="https://afnan-wazir786.github.io/salt-in-paper/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            <div class="portfolio-card-links"><a href="https://afnan-wazir786.github.io/salt-in-paper/" target="_blank"><i class="ph ph-arrow-square-out"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card reveal" data-category="ui">
+                    <div class="portfolio-img-wrapper">
+                        <img src="./image/annimation.png" alt="Dashboard">
+                        <div class="project-number">07</div>
+                    </div>
+                    <div class="portfolio-card-body">
+                        <div class="portfolio-card-tags"><span>Css</span><span>Jawa script</span><span>CSS</span></div>
+                        <h3>Animation web</h3>
+                        <p>A complete Animation Website Make By Afnan Aziz.</p>
+                        <div class="portfolio-card-footer">
+                            <a href="https://afnan-wazir786.github.io/Annimation/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            <div class="portfolio-card-links"><a href="https://afnan-wazir786.github.io/Annimation/" target="_blank"><i class="ph ph-arrow-square-out"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-card reveal" data-category="web">
+                    <div class="portfolio-img-wrapper">
+                        <img src="./image/eccomercee.png" alt="Restaurant">
+                        <div class="project-number">08</div>
+                    </div>
+                    <div class="portfolio-card-body">
+                        <div class="portfolio-card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <h3>Ecommerce-Website</h3>
+                        <p>Built a responsive eCommerce website featuring product listings, shopping cart functionality, and a user-friendly interface for seamless online shopping.</p>
+                        <div class="portfolio-card-footer">
+                            <a href="https://afnan-wazir786.github.io/Ecommerce-Website/" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                            <div class="portfolio-card-links"><a href="https://afnan-wazir786.github.io/Ecommerce-Website/" target="_blank"><i class="ph ph-arrow-square-out"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+             
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Contact Me</h2>
+                <p>Message me to discuss a project</p>
+            </div>
+            <div class="contact-wrapper reveal">
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="ph ph-phone"></i></div>
+                        <div><h4>Phone</h4><p>+92 334 1982718</p></div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="ph ph-envelope"></i></div>
+                        <div><h4>Email</h4><p>afnanahma3@gmail.com</p></div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="ph ph-map-pin"></i></div>
+                        <div><h4>Location</h4><p>Karachi, Pakistan</p></div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-control" placeholder="What is this about?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="5" name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send a Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.facebook.com/Rebel.Star.313" class="social-link"><i class="ph ph-facebook-logo"></i></a>
+                <a href="https://x.com/" class="social-link"><i class="ph ph-twitter-logo"></i></a>
+                <a href="https://www.instagram.com/?hl=en" class="social-link"><i class="ph ph-instagram-logo"></i></a>
+                <a href="https://pk.linkedin.com/" class="social-link"><i class="ph ph-linkedin-logo"></i></a>
+                <a href="https://github.com/" class="social-link"><i class="ph ph-github-logo"></i></a>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">&copy; 2025 Afnan Aziz. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast">Message Successfully Sent!</div>
+
+    <!-- Scroll to Top -->
+    <button id="scrollTopBtn" class="scroll-top-btn"><i class="ph ph-arrow-up"></i></button>
+
+    <script src="main.js"></script>
+</body>
+</html>
